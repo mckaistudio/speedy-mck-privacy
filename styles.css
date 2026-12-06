@@ -1,0 +1,152 @@
+/* Speedy MCK by MCK AI Studio — Lightweight Commercial Landing Page Styles */
+:root {
+  --bg-deep: #060d1f;
+  --bg-card: rgba(15, 23, 42, 0.72);
+  --border-glass: rgba(148, 163, 184, 0.22);
+  --silver: #cbd5e1;
+  --silver-muted: #94a3b8;
+  --ice: #38bdf8;
+  --royal: #2563eb;
+  --royal-deep: #1e5fc4;
+  --white: #f8fafc;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: radial-gradient(circle at 18% 12%, rgba(37, 99, 235, 0.26), transparent 42%),
+              radial-gradient(circle at 82% 8%, rgba(56, 189, 248, 0.18), transparent 38%),
+              var(--bg-deep);
+  color: var(--white);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: var(--ice); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+header.nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(14px);
+  background: rgba(6, 13, 31, 0.82);
+  border-bottom: 1px solid var(--border-glass);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; gap: 16px;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.3px; }
+.brand-badge {
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--royal), var(--ice));
+  display: grid; place-items: center; font-weight: 800; color: var(--white);
+}
+.nav-links { display: flex; gap: 18px; font-size: 0.92rem; flex-wrap: wrap; }
+.nav-links a { color: var(--silver); }
+.nav-links a:hover { color: var(--white); text-decoration: none; }
+
+.hero { padding: 72px 0 48px; text-align: center; }
+.pill {
+  display: inline-block; padding: 5px 14px; border-radius: 999px;
+  font-size: 0.8rem; font-weight: 600; color: var(--ice);
+  background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35);
+  margin-bottom: 18px;
+}
+h1 {
+  font-size: clamp(2rem, 4.5vw, 3.1rem); line-height: 1.15; margin-bottom: 16px;
+  background: linear-gradient(135deg, #ffffff 10%, var(--silver) 60%, var(--ice) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero p { max-width: 680px; margin: 0 auto 28px; color: var(--silver); font-size: 1.05rem; }
+
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+  border: 1px solid var(--border-glass); cursor: pointer; transition: transform 0.15s ease;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--royal), var(--royal-deep));
+  color: var(--white); border-color: rgba(56, 189, 248, 0.45);
+}
+.btn-secondary { background: var(--bg-card); color: var(--silver); }
+.btn:hover { transform: translateY(-1px); text-decoration: none; }
+.cta-note { margin-top: 12px; font-size: 0.84rem; color: var(--silver-muted); }
+
+section { padding: 48px 0; }
+h2 { font-size: 1.75rem; margin-bottom: 10px; color: var(--white); }
+.section-sub { color: var(--silver-muted); margin-bottom: 28px; max-width: 700px; }
+
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: 14px; padding: 22px;
+  backdrop-filter: blur(10px);
+}
+.card h3 { font-size: 1.1rem; margin-bottom: 8px; color: var(--white); }
+.card p, .card li { color: var(--silver); font-size: 0.94rem; }
+.card ul { list-style: none; display: grid; gap: 8px; margin-top: 10px; }
+
+.card-pro {
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 0 28px rgba(37, 99, 235, 0.22);
+}
+.price { font-size: 1.8rem; font-weight: 800; color: var(--ice); margin: 10px 0 4px; }
+.price small { font-size: 0.9rem; font-weight: 500; color: var(--silver-muted); }
+
+.shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.shot-card { text-align: center; }
+.shot-card img {
+  width: 100%; max-width: 340px; height: auto; border-radius: 12px;
+  border: 1px solid var(--border-glass); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+.shot-card figcaption { margin-top: 10px; font-size: 0.88rem; color: var(--silver-muted); }
+
+.faq-item { border-bottom: 1px solid var(--border-glass); padding: 16px 0; }
+.faq-item summary { font-weight: 600; cursor: pointer; color: var(--white); }
+.faq-item p { margin-top: 8px; color: var(--silver); font-size: 0.93rem; }
+
+.notice-box {
+  background: rgba(37, 99, 235, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 12px; padding: 16px 20px; color: var(--silver); font-size: 0.92rem;
+}
+
+footer {
+  border-top: 1px solid var(--border-glass);
+  padding: 28px 0 40px; margin-top: 32px;
+  color: var(--silver-muted); font-size: 0.88rem;
+}
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+/* Small screens: keep navigation and cards inside the viewport without JavaScript. */
+@media (max-width: 760px) {
+  .nav-inner { height: auto; min-height: 64px; padding-top: 12px; padding-bottom: 12px; flex-direction: column; align-items: flex-start; }
+  .nav-links { width: 100%; gap: 10px 16px; line-height: 1.8; }
+  .hero { padding-top: 44px; padding-bottom: 30px; }
+  .grid-2, .grid-3, .shot-grid { grid-template-columns: minmax(0, 1fr); }
+  .footer-inner { flex-direction: column; }
+}
+@media (max-width: 420px) {
+  .container { padding-left: 16px; padding-right: 16px; }
+  section { padding-top: 30px; padding-bottom: 30px; }
+  .card { padding: 16px; }
+  .nav-links { gap: 6px 14px; font-size: 0.88rem; }
+  .price { overflow-wrap: anywhere; }
+}
+/* Accessible focus indication and reduced motion preference. */
+a:focus-visible, .faq-item summary:focus-visible {
+  outline: 2px solid var(--ice);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none; }
+  .btn:hover { transform: none; }
+}
